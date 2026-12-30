@@ -1,0 +1,13 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+# Also install the Apple Silicon Mac files, so one folder works on both Linux and Mac.
+supportedArchitectures:
+  os: [current, darwin]
+  cpu: [current, arm64]
+  libc: [glibc]
+onlyBuiltDependencies:
+  - "@embedded-postgres/darwin-arm64"
+  - "@embedded-postgres/darwin-x64"
+  - "@embedded-postgres/linux-arm64"
+  - "@embedded-postgres/linux-x64"

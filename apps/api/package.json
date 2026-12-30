@@ -1,0 +1,32 @@
+{
+  "name": "@asistyn/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@asistyn/ai": "workspace:*",
+    "@asistyn/contracts": "workspace:*",
+    "@asistyn/core": "workspace:*",
+    "@asistyn/db": "workspace:*",
+    "@nestjs/common": "12.8.0",
+    "@nestjs/core": "12.8.0",
+    "@nestjs/platform-express": "12.8.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/pg": "^8.0.0",
+    "pg": "^8.23.0"
+  },
+  "nx": {
+    "tags": [
+      "type:server"
+    ]
+  }
+}

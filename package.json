@@ -1,0 +1,34 @@
+{
+  "name": "asistyn",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "nx run-many -t build",
+    "lint": "node scripts/lint.mjs",
+    "check": "node scripts/check-icons.mjs && node scripts/check-rules.mjs",
+    "test": "node scripts/test.mjs",
+    "affected": "nx affected -t build",
+    "graph": "nx graph",
+    "db:migrate": "node packages/db/migrate.mjs",
+    "dev:api": "nx run @asistyn/api:build && node --env-file=.env apps/api/dist/main.js",
+    "dev:web": "nx run @asistyn/web:dev",
+    "start:local": "node scripts/local.mjs"
+  },
+  "devDependencies": {
+    "@nx/devkit": "24.2.1",
+    "@nx/eslint-plugin": "24.2.1",
+    "@types/node": "^22.0.0",
+    "embedded-postgres": "17.12.0-beta.19",
+    "eslint": "10.17.0",
+    "nx": "24.2.1",
+    "pg": "^8.23.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.79.0",
+    "vitest": "^4.0.0"
+  }
+}

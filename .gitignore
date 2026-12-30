@@ -1,0 +1,14 @@
+node_modules
+dist
+.next
+.nx
+coverage
+.DS_Store
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.local
+_to_delete/
+.claude/worktrees/
